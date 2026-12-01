@@ -47,6 +47,7 @@ Work Experience
 ### **BSc in Computer Science** | University of Modena and Reggio Emilia
 *Modena, Italy • Sep 2023 – Jul 2026*
 - **Grade:** 110/110 summa cum laude with special commendation proposal (GPA: 4.00/4.00)
+- **Academic Distinctions**: Awarded cum laude (30L) in 9 exams
 - **Thesis:** *Formal Analysis of Challenge-Response Protocols: From Clone Detection to Response Loss Mechanisms* (Supervisor: Prof. Luca Ferretti)
 - **Relevant Coursework:** Cyber-physical Security, CyberChallenge.IT 2026, Protocols and Network
 
